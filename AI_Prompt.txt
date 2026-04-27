@@ -1,0 +1,48 @@
+AI Prompt
+
+Design a modern real estate web application UI with a clean, premium, and minimal aesthetic single-page.
+
+Style:
+- Use a professional SaaS look inspired by Zillow and Airbnb
+- Emphasize trust, clarity, and usability
+- Soft shadows, rounded corners, and glassmorphism where appropriate
+
+Layout:
+- Sticky top navigation bar with logo, links (Home, Buy, Rent, Contact), and CTA button
+- Hero section with a full-width background image of modern properties
+- Prominent search bar (location, price, property type)
+- Property listings displayed in a responsive card grid
+- Each card includes image, price, location, tags, and hover animation
+- Sidebar or top filters with dropdowns and sliders
+- Footer with multiple columns and dark theme
+
+Color palette:
+- Primary: deep navy (#0F172A)
+- Accent: blue (#3B82F6)
+- Secondary accent: green (#22C55E)
+- Background: light gray (#F8FAFC)
+- Text: dark gray (#111827)
+
+Typography:
+- Use Inter or Poppins
+- Bold headings, clean readable body text
+
+Animations:
+- Smooth hover effects on cards (scale + shadow)
+- Fade-in and slide-up animations on scroll
+- Navbar background transition on scroll
+- Button hover states with subtle glow or color shift
+
+UX:
+- Mobile-first responsive design
+- Fast, intuitive filtering
+
+- Clear call-to-action buttons
+- Minimal clutter, lots of whitespace
+
+Tech hints:
+- Use Framer Motion for animations
+- Optimize for performance and fast loading
+
+Goal:
+Create a visually appealing, high-conversion real estate platform that feels modern, trustworthy, and easy to use.
