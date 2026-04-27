@@ -1,0 +1,1 @@
+<img src="https://raw.githubusercontent.com/cai-ro-coders/Claude-Code-MiniMax-M2.7-Ollama-Build-and-Test-a-Laravel-React-SPA/refs/heads/main/claude_code_minimax_ollama_reactlaravel.png" alt="Cairocoders Ednalan">
